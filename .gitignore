@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-demo/
+.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+*.zip
+.DS_Store
